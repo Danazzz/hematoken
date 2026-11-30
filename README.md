@@ -57,3 +57,7 @@ Compare the same task in fresh checkouts with the same starting files, model, an
 ## Project information
 
 Read the [skill instructions](skills/token-saver/SKILL.md), [privacy notice](PRIVACY.md), and [contribution guide](CONTRIBUTING.md). For an example of the format this project uses, see the [Agent Skills specification](https://agentskills.io/specification).
+
+## License
+
+The skill, documentation, and example are available under the [MIT License](LICENSE).

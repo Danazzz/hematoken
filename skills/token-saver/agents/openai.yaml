@@ -1,0 +1,4 @@
+interface:
+  display_name: "Token Saver"
+  short_description: "Spend less context on everyday coding tasks"
+  default_prompt: "Use $token-saver to make this change with a small context and verify the result."
